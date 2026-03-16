@@ -1,61 +1,115 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-<title>Daftar Kuota</title>
-
-<style>
-body{
-font-family:Arial;
-background:#f2f2f2;
-display:flex;
-justify-content:center;
-align-items:center;
-height:100vh;
-}
-
-.box{
-background:white;
-padding:20px;
-border-radius:10px;
-width:250px;
-text-align:center;
-}
-
-input{
-width:100%;
-padding:10px;
-margin:5px 0;
-}
-
-button{
-width:100%;
-padding:10px;
-background:#0099ff;
-color:white;
-border:none;
-}
-</style>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Produk</title>
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      margin:0;
+      padding:0;
+      background:#f3f3f3;
+      color:#222;
+    }
+    .container{
+      max-width:900px;
+      margin:auto;
+      padding:20px;
+    }
+    .header{
+      background:#2f2f2f;
+      color:white;
+      padding:20px;
+      border-radius:12px;
+      margin-bottom:20px;
+    }
+    .note{
+      background:#fff3cd;
+      color:#664d03;
+      padding:12px;
+      border-radius:10px;
+      margin-bottom:20px;
+    }
+    .card{
+      background:white;
+      border-radius:14px;
+      padding:18px;
+      margin-bottom:18px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    }
+    .card h2{
+      margin-top:0;
+    }
+    .btn{
+      display:inline-block;
+      background:#25D366;
+      color:white;
+      text-decoration:none;
+      padding:10px 16px;
+      border-radius:10px;
+      font-weight:bold;
+      margin-top:10px;
+    }
+    .footer{
+      margin-top:30px;
+      background:#2f2f2f;
+      color:white;
+      padding:20px;
+      border-radius:12px;
+    }
+    ul{
+      padding-left:20px;
+    }
+  </style>
 </head>
-
 <body>
+  <div class="container">
 
-<div class="box">
-<h2>Daftar Kuota PO</h2>
+    <div class="header">
+      <h1>Daftar Harga Paket AKRAB</h1>
+      <p>Hot Promo • Best Seller • Order via WhatsApp</p>
+    </div>
 
-<input type="text" placeholder="Nama">
-<input type="text" placeholder="Nomor HP">
+    <div class="note">
+      ⚠️ Sedikit perubahan harga pada sebagian produk, harap diperhatikan.
+    </div>
 
-<button onclick="daftar()">Daftar</button>
+    <div class="card">
+      <h2>SUPERMINI</h2>
+      <p><b>Jam 8± Rp45.000</b> • <b>Jam 9± Rp46.000</b></p>
+      <ul>
+        <li>Area 1: 13 GB</li>
+        <li>Area 2: 15 GB</li>
+        <li>Area 3: 20 GB</li>
+        <li>Area 4: 30 GB+</li>
+      </ul>
+      <a class="btn" href="https://wa.me/62831110690513" target="_blank">Pesan via WhatsApp</a>
+    </div>
 
-<p id="hasil"></p>
-</div>
+    <div class="card">
+      <h2>MINI</h2>
+      <p><b>Jam 8± Rp58.000</b> • <b>Jam 9± Rp60.000</b></p>
+      <ul>
+        <li>Area 1: 31 GB</li>
+        <li>Area 2: 33 GB</li>
+        <li>Area 3: 38 GB</li>
+        <li>Area 4: 48 GB+</li>
+      </ul>
+      <a class="btn" href="https://wa.me/62831110690513" target="_blank">Pesan via WhatsApp</a>
+    </div>
 
-<script>
-function daftar(){
-document.getElementById("hasil").innerText="Kuota akan diisi besok";
-}
-</script>
+    <div class="footer">
+      <h3>Detail Paket & Ketentuan</h3>
+      <ul>
+        <li>Wajib cek area sebelum order</li>
+        <li>Masa aktif 28 - 30 hari</li>
+        <li>Bisa untuk AXIS & XL</li>
+        <li>Jika paket lama belum dihapus, order bisa gagal</li>
+      </ul>
+      <p>WhatsApp: 083110690513</p>
+    </div>
 
+  </div>
 </body>
 </html>
